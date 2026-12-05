@@ -1,0 +1,21 @@
+# CHOIR-1 build configuration for fm1-base (base/tools/build.py)
+name = "CHOIR1"
+# Temporary local dev package identity (check against The Firmware Hub before public release)
+id_prefix = "FM-1_79"
+usb_manufacturer = "CHOIR-1"
+usb_product = "CHOIR-1 FM-1"
+o2 = ["harmonizer.c", "choir_dsp.c", "mouth_gfx.c"]
+words = "words.tsv"
+ble = false
+companion = false
+
+# Firmware metadata (base/tools/firmware_json.py)
+author = "Alan Sapede"
+licence = "MIT"
+tagline = "elastic 4-voice harmonizing choir inspired by David Li"
+description = "A standalone 4-voice procedural vocal synthesizer inspired by David Li's Adult Swim Choir. Play a single key for contextual SATB harmonies with natural backing-voice lag, switch to 4-voice Free Poly, shape vowels and mouth stretch with stock key pressure and knobs, and watch four shaded rubbery mouths sing on the 240x240 display."
+tags = ["synth", "chords", "ambient", "generative"]
+repo = "https://github.com/crystalin/fm1choirs"
+site = "https://github.com/crystalin/fm1choirs"
+install = "https://github.com/crystalin/fm1choirs"
+screenshot = "docs/img/screen-singing.png"

@@ -1,0 +1,19 @@
+# Build artifacts
+app/build/
+app/web/words/
+tests/bin/
+tests/out/
+*.o
+*.elf
+*.bin
+*.fwsc
+*.wav
+*.png
+*.ppm
+!docs/img/*.png
+
+# Local Python / editor
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

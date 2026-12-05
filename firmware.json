@@ -1,0 +1,19 @@
+{
+  "schema": 1,
+  "id": "choir1",
+  "name": "CHOIR-1",
+  "author": "Alan Sapede",
+  "license": "MIT",
+  "tagline": "elastic 4-voice harmonizing choir inspired by David Li",
+  "description": "A standalone 4-voice procedural vocal synthesizer inspired by David Li's Adult Swim Choir. Play a single key for contextual SATB harmonies with natural backing-voice lag, switch to 4-voice Free Poly, shape vowels and mouth stretch with stock key pressure and knobs, and watch four shaded rubbery mouths sing on the 240x240 display.",
+  "tags": ["synth", "chords", "ambient", "generative"],
+  "install": "https://github.com/crystalin/fm1choirs",
+  "site": "https://github.com/crystalin/fm1choirs",
+  "source": "https://github.com/crystalin/fm1choirs",
+  "screenshot": "docs/img/screen-singing.png",
+  "hardware": {
+    "models": ["FM-1"],
+    "flash": ["856014", "B36014"],
+    "features": ["usb-audio-in", "usb-audio-out", "velocity", "pressure", "screen-reader"]
+  }
+}
