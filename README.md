@@ -65,7 +65,7 @@ Built clean-room in float-only C99 on top of [`charlesvestal/fm1-base`](https://
 ./build.sh --web
 ```
 
-> **Note before public release:** `app/fm1.toml` currently uses a temporary local `id_prefix = "FM-1_79"`. Check against The Firmware Hub before publishing a release.
+> **Package identity:** `FM-1_319` (release `0.1.0` → `FM-1_319000100`, verified unused across The Firmware Hub catalog and GitHub code search).
 
 ## Installing on an FM-1
 
@@ -79,3 +79,4 @@ python3 base/tools/fm1_install.py app/build/choir1.fwsc
 
 - Application code (`app/`, `tests/`, `build.sh`): **MIT**
 - Platform submodule (`base/`): **MPL-2.0** (`charlesvestal/fm1-base` + `hugelton/felucca-bsp`)
+- Packaged JieLi AC79 SDK boot/config files (`uboot.boot`, `cfg_tool.bin`, `eq_cfg_hw.bin` inside `.fwsc`): **Apache-2.0**

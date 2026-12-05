@@ -1,7 +1,7 @@
 # CHOIR-1 build configuration for fm1-base (base/tools/build.py)
 name = "CHOIR1"
-# Temporary local dev package identity (check against The Firmware Hub before public release)
-id_prefix = "FM-1_79"
+# Package identity verified unused in The Firmware Hub catalog and GitHub code search
+id_prefix = "FM-1_319"
 usb_manufacturer = "CHOIR-1"
 usb_product = "CHOIR-1 FM-1"
 o2 = ["harmonizer.c", "choir_dsp.c", "mouth_gfx.c"]
