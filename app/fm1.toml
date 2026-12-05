@@ -1,7 +1,7 @@
 # CHOIR-1 build configuration for fm1-base (base/tools/build.py)
 name = "CHOIR1"
-# Package identity verified unused in The Firmware Hub catalog and GitHub code search
-id_prefix = "FM-1_319"
+# Package identity (2-digit prefix -> 8-digit release ID FM-1_31XXYYZZ, passes Firmware Hub 3-8 digit check)
+id_prefix = "FM-1_31"
 usb_manufacturer = "CHOIR-1"
 usb_product = "CHOIR-1 FM-1"
 o2 = ["harmonizer.c", "choir_dsp.c", "mouth_gfx.c"]

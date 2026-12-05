@@ -65,11 +65,11 @@ Built clean-room in float-only C99 on top of [`charlesvestal/fm1-base`](https://
 ./build.sh --web
 ```
 
-> **Package identity:** `FM-1_319` (release `0.1.0` → `FM-1_319000100`, verified unused across The Firmware Hub catalog and GitHub code search).
+> **Package identity:** `FM-1_31` (release `0.1.0` → `FM-1_31000100`, 8 digits; verified free against The Firmware Hub catalog/reserved ranges and GitHub code search).
 
 ## Installing on an FM-1
 
-Back up your existing projects and presets first (requires stock V15 or a compatible custom bootloader). With the FM-1 connected over USB:
+Back up your existing projects, voices, and samples first (requires stock V15 or a compatible custom bootloader). CHOIR-1 uses its own preset storage format and does not read projects, patches, or samples from stock or other custom firmwares. With the FM-1 connected over USB:
 
 ```sh
 python3 base/tools/fm1_install.py app/build/choir1.fwsc
