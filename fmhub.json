@@ -4,5 +4,6 @@
   "kinds": ["synth"],
   "devices": ["m-vave-fm-1"],
   "image": "docs/img/screen-singing.png",
-  "color": "#F8B294"
+  "color": "#F8B294",
+  "verify": "hub-73ce8bc3"
 }
