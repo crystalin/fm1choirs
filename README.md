@@ -6,6 +6,8 @@ Built clean-room in float-only C99 on top of [`charlesvestal/fm1-base`](https://
 
 ![CHOIR-1 singing](docs/img/screen-singing.png)
 
+**[Install directly in your browser on The Firmware Hub →](https://thefirmwarehub.com/firmware/davidschoirs/)** (Chrome/Edge over USB Web MIDI, no toolchain required)
+
 ## Features
 
 - **4-Voice Contextual Auto-Harmonizer (`app/harmonizer.c`):** Hold a melody note on the 27-key silicone keyboard and 3 SATB backing mouths wrap smooth, voice-led chords around it. Repeating a note evolves the progression using functional transition weights and history penalties. Six styles: `CHORALE`, `HAUNTED`, `LUSH 7`, `SACRED`, `CHROMA` (Neo-Riemannian mediant drifts), and `UNISON`, plus chromatic borrowed-chord fallback and optional Scale Lock.
@@ -69,7 +71,10 @@ Built clean-room in float-only C99 on top of [`charlesvestal/fm1-base`](https://
 
 ## Installing on an FM-1
 
-Back up your existing projects, voices, and samples first (requires stock V15 or a compatible custom bootloader). CHOIR-1 uses its own preset storage format and does not read projects, patches, or samples from stock or other custom firmwares. With the FM-1 connected over USB:
+Back up your existing projects, voices, and samples first (requires stock V15 or a compatible custom bootloader). CHOIR-1 uses its own preset storage format and does not read projects, patches, or samples from stock or other custom firmwares.
+
+- **One-click browser install (recommended):** Plug your FM-1 in over USB and install directly from **[The Firmware Hub](https://thefirmwarehub.com/firmware/davidschoirs/)** in Chrome or Edge.
+- **Command-line install:** Download `choir1-0.1.0.fwsc` from [Releases](https://github.com/crystalin/fm1choirs/releases) (or build it locally) and run:
 
 ```sh
 python3 base/tools/fm1_install.py app/build/choir1.fwsc
