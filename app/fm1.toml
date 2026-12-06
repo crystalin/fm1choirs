@@ -17,5 +17,5 @@ description = "A standalone 4-voice procedural vocal synthesizer inspired by Dav
 tags = ["synth", "chords", "ambient", "generative"]
 repo = "https://github.com/crystalin/fm1choirs"
 site = "https://github.com/crystalin/fm1choirs"
-install = "https://github.com/crystalin/fm1choirs"
+install = "https://thefirmwarehub.com/firmware/davidschoirs/"
 screenshot = "docs/img/screen-singing.png"
